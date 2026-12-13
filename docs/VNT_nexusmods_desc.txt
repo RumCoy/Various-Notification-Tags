@@ -1,0 +1,53 @@
+[url=https://github.com/alandtse/CommonLibSSE-NG]SKSE plugin[/url] for all [b][color=#f1c232]SE[/color][/b]/[b][color=#f1c232]AE[/color][/b] game versions up to 1.7.104, and [b][color=#f1c232]VR^[/color][/b]. Tested on 1.7.104.
+
+[b][color=#f1c232]Requirements[/color][/b]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/30379]Skyrim Script Extender (SKSE64)[/url]﻿ [b][color=#f1c232](Required)[/color][/b]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url]﻿ [b][color=#f1c232](Required)[/color][/b]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/120352]SKSE Menu Framework[/url]﻿ (Optional, to [b][color=#a4c2f4]hide tags while in-game[/color][/b])
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] More information in [b][color=#f1c232]Installation[/color][/b] below
+
+[b][color=#f1c232]Compatibility[/color][/b]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] Safe to enable/disable at any time during your save
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [b][color=#a4c2f4]Compatible with everything[/color][/b]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] More information in [b][color=#f1c232]Compatibility[/color][/b] below
+
+[b][color=#a4c2f4]My Other Mods[/color][/b]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/103920]Various Dialogue Tags (VDT)[/url]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/151404]Various Book Tags (VBT)[/url]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/203099]Various Quest Tags (VQT)[/url]
+[font=Tahoma][color=#f1c232]   ﻿✧[/color][/font] [url=https://www.nexusmods.com/skyrimspecialedition/mods/141632]Skyrim Autocorrect (SKAU)[/url]
+
+[center][img]https://staticdelivery.nexusmods.com/mods/1704/images/63625/63625-1676996761-82027629.png[/img][/center]
+A(nother) niche mod (thank you, [url=https://www.nexusmods.com/profile/Neyjamin]Neyjamin[/url], for the suggestion)—likely largely helpful for those who seem to be playing Modrim™ and are barraged with a cavalcade of notifications. VNT adds mod tags to the notifications in the corner of your screen. [s]Would've been helpful in learning what mod was preventing me from equipping armor.[/s]
+
+VNT [b][color=#a4c2f4]automatically tags mod notifications[/color][/b] by default (disable in [b]UserConfig[/b]), and [b][color=#a4c2f4]will automatically create tags based on plugin filename[/color][/b] when needed. Custom tags can be added to [b]VxT_TagDeck_*.toml[/b] dynamic files (one file works across all VxT mods). Additionally, the [b]UserConfig[/b] lets you enable tags for vanilla/DLC/CC, control tags for spell/magic-related notifications, and choose the tag's style and position. Alternatively, [url=https://www.nexusmods.com/skyrimspecialedition/mods/120352]SKSE Menu Framework[/url] adds settings in-game.
+
+The [b]"Immersive" Mode[/b] (enabled by default) hides tags when the notification already reasonably identifies its mod.
+
+VNT is an SKSE plugin, with [url=https://github.com/RumCoy/Various-Notification-Tags]source code available on GitHub[/url]. While it comes with its own curated built-in list of 1180+ mods [color=#B0B0B0][i](yes, it's 1181—you caught me)[/i][/color], you can change or add mods via dynamic [b]VxT_TagDeck_*.toml[/b] files, replacing * with any name you want (these files are meant to work across the entire VxT suite).
+[color=#a4c2f4][b]VxT_TagDeck_*.toml example:[/b][/color][b]
+[color=#a4c2f4][spoiler][color=#ffffff][quote]
+[b]Only include the [i][Plugin."..."][/i] sections and fields you want to add or change.
+This is the whole file for VxT_TagDeck_DynamicExample_With+Strange#File-name.toml:[code]
+[Plugin."Ash Nazg.esp"]
+LongTag = ["Hey Macarena"]
+VNT.IncludeForms = [0xD6B, 0x00000E6C]      # Tags ONLY the specified FormIDs.
+VNT.ExcludeForms = [0x000A0C, 0xD5A]        # Excludes these FormIDs.
+
+[Plugin."Noot#Noot.esp"]
+ShortTag = ["1stTag", "2ndTag"]
+[/b][/code][/quote][/color][/spoiler][/color][/b]
+
+[line]
+[font=Arial][size=5][b][color=#f1c232]Installation[/color][/b][/size][/font]
+Install like any other mod. Requires [url=https://www.nexusmods.com/skyrimspecialedition/mods/30379]Skyrim Script Extender (SKSE64)[/url] and [url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url].
+[url=https://www.nexusmods.com/skyrimspecialedition/mods/120352]SKSE Menu Framework[/url] is optional. Allows you to change presence of tags while in-game.
+
+[font=Arial][size=5][b][color=#f1c232]Compatibility[/color][/b][/size][/font]
+[color=#f1c232][b][font=Verdana]✧[/font][/b][/color] [b]Compatible with everything[/b]. No performance impact.
+Compatible with [url=https://www.nexusmods.com/skyrimspecialedition/mods/67975]Advanced Notification Log NG[/url], [url=https://www.nexusmods.com/skyrimspecialedition/mods/76947]Notification Log SSE NG[/url], and [url=https://www.nexusmods.com/skyrimspecialedition/mods/67925]Notification Filter[/url].
+^[b]VR users:[/b] You likely won't see tags for spells.
+
+[line]
+[center]
+Feedback is always welcome. DMs are always open![/center]
